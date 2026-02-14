@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///D:/talent/TalentMatch/src/app/candidate/profile-preview/print.css"],"sourcesContent":["/* Print styles for CV */\r\n@media print {\r\n  body {\r\n    background: white !important;\r\n  }\r\n  \r\n  .print\\:hidden {\r\n    display: none !important;\r\n  }\r\n  \r\n  #cv-content {\r\n    width: 100% !important;\r\n    margin: 0 !important;\r\n    box-shadow: none !important;\r\n  }\r\n  \r\n  .break-inside-avoid {\r\n    break-inside: avoid;\r\n    page-break-inside: avoid;\r\n  }\r\n  \r\n  @page {\r\n    size: A4;\r\n    margin: 0;\r\n  }\r\n}\r\n"],"names":[],"mappings":"AACA;EACE;;;;EAIA;;;;EAIA;;;;;;EAMA;;;;;EAKA"}}]
+}

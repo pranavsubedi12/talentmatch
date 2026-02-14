@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/candidate/Dashboard/page": "app/candidate/Dashboard/page.js",
+  "/candidate/create/page": "app/candidate/create/page.js",
+  "/candidate/edit/page": "app/candidate/edit/page.js",
+  "/candidate/page": "app/candidate/page.js",
+  "/candidate/profile-preview/page": "app/candidate/profile-preview/page.js",
+  "/page": "app/page.js"
+}

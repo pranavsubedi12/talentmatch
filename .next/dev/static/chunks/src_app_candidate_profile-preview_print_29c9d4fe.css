@@ -1,0 +1,28 @@
+/* [project]/src/app/candidate/profile-preview/print.css [app-client] (css) */
+@media print {
+  body {
+    background: #fff !important;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  #cv-content {
+    width: 100% !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+
+  .break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  @page {
+    size: A4;
+    margin: 0;
+  }
+}
+
+/*# sourceMappingURL=src_app_candidate_profile-preview_print_29c9d4fe.css.map*/

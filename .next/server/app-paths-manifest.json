@@ -1,0 +1,9 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/candidate/create/page": "app/candidate/create/page.js",
+  "/candidate/page": "app/candidate/page.js",
+  "/candidate/profile-preview/page": "app/candidate/profile-preview/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
